@@ -1,4 +1,4 @@
 # SpreadsheetExtensions
 
 ## Supported Spreadsheet Libraries
-* EPPlus
+* [[EPPlus|SpreadsheetExtensions.EPPlus]]
