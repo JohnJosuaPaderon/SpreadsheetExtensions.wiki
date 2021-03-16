@@ -1,1 +1,1 @@
-# Welcome to the **SpreadsheetExtensions** wiki!
+# SpreadsheetExtensions
