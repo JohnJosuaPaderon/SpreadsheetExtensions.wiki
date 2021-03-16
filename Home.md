@@ -1,1 +1,1 @@
-Welcome to the ***SpreadsheetExtensions*** wiki!
+Welcome to the **SpreadsheetExtensions** wiki!
